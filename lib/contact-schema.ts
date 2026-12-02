@@ -11,8 +11,7 @@ export const PROJECT_TYPES = [
 ] as const;
 
 export const BUDGET_RANGES = [
-  "Under ₹1L",
-  "₹1–3L",
+  "Under ₹1L",  "₹1–3L",
   "₹3–5L",
   "₹5–15L",
   "₹15L+",
