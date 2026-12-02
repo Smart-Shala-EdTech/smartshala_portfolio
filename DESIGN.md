@@ -13,7 +13,6 @@ SmartShala's visual identity should feel like a well-run campus during fest week
 Every decision should answer: **does this feel crafted or generated?**
 
 The design leans into craft: subtle textures, considered whitespace, type that has personality, and motion that feels like breathing rather than a demo.
-
 ---
 
 ## 2. Color System
